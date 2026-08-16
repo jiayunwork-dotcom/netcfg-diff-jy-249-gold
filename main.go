@@ -90,7 +90,7 @@ func diffDirs(oldDir, newDir, exts string) (string, error) {
 		if err != nil {
 			return "", err
 		}
-		if strings.Contains(rep, "-") || strings.Contains(rep, "+") {
+		if strings.Contains(rep, "- ") || strings.Contains(rep, "+ ") {
 			totalChanged++
 		}
 		b.WriteString(rep)
